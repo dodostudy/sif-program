@@ -7,6 +7,10 @@
           {
             "type": "command",
             "command": "node .github/init.js || bun .github/init.js"
+          },
+          {
+            "type": "command",
+            "command": "node .github/setup.js"
           }
         ]
       }
